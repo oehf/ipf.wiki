@@ -1,1 +1,1 @@
-Follow "this link":http://oehf.github.io/ipf to the official IPF Documentation
+Follow "this link":http://oehf.github.io/ipf-docs to the official IPF Documentation
